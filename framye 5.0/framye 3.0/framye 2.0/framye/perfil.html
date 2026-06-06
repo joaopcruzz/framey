@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Framey</title>
+
+    <!-- Ícones -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../framye/CSS/perfil.css">
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <header class="topo">
+
+        <h1>FRAMEY</h1>
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <a href="menu_principal.html">
+                <i class="fa-solid fa-house"></i>
+            </a>
+
+            <a href="audio.html">
+                <i class="fa-solid fa-microphone"></i>
+            </a>
+
+            <a href="fotos.html">
+                <i class="fa-solid fa-image"></i>
+            </a>
+
+            <a href="historias.html">
+                <i class="fa-solid fa-book-open"></i>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </nav>
+
+    </header>
+
+<!-- CONTAINER -->
+    <main class="perfil-container">
+
+        <!-- LADO ESQUERDO -->
+        <section class="perfil-card">
+
+            <!-- FOTO -->
+            <img
+            src="../framye/img/dani.jpeg"
+            class="foto">
+
+            <!-- NOME -->
+            <h2>Daniele muniz</h2>
+
+            <!-- CARGO -->
+            <p class="cargo">
+                Guardando memórias ✨
+            </p>
+
+            <!-- NÚMEROS -->
+            <div class="numeros">
+
+                <div>
+                    <h3>24</h3>
+                    <p>Fotos</p>
+                </div>
+
+                <div>
+                    <h3>12</h3>
+                    <p>Histórias</p>
+                </div>
+
+            </div>
+
+            <!-- BOTÃO -->
+            <button class="editar">
+
+                Editar Perfil
+
+            </button>
+
+        </section>
+
+        <!-- LADO DIREITO -->
+        <section class="informacoes">
+
+            <!-- SOBRE -->
+<div class="box">
+
+    <div class="titulo-box">
+
+        <h2 id="tituloSobre">
+            Sobre Mim
+        </h2>
+
+        <!-- LAPIS -->
+        <i
+        class="fa-solid fa-pen editar-icone"
+        onclick="editarTexto('textoSobre')">
+        </i>
+
+    </div>
+
+    <p id="textoSobre">
+
+        Bem-vindo ao meu Framey.
+        Aqui guardo momentos especiais,
+        histórias e memórias importantes.
+
+    </p>
+
+</div>
+            <!-- MEMÓRIAS -->
+            <div class="box">
+
+                <h2>Momentos Favoritos</h2>
+
+                <div class="favoritas">
+
+                    <img src="../framye/img/placa.jpg">
+
+                    <img src="../framye/img/rio.jpg">
+
+                    <img src="../framye/img/rochas.jpg">
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>

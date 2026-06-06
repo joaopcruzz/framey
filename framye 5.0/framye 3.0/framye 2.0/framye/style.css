@@ -1,0 +1,768 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4e1c1; /* cor areia */
+}
+
+/* Seção principal */
+.intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centraliza vertical */
+    align-items: center; /* centraliza horizontal */
+    text-align: center;
+}
+
+/* Nome Framey */
+.logo {
+    font-size: 80px;
+    color: #5a3e2b;
+    margin-bottom: 20px;
+}
+
+/* Imagem */
+.imagem {
+    width: 120px; /* tamanho menor */
+    height: auto;
+    margin-bottom: 30px;
+    display: block;
+}
+
+/* Botão */
+.btn {
+    text-decoration: none;
+    padding: 15px 40px;
+    background-color: #5a3e2b;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.btn:hover {
+    background-color: #3e2a1d;
+    transform: scale(1.05);
+}
+
+
+/* LINK QUEM SOMOS */
+.sobre-link {
+    position: absolute;
+
+    bottom: 20px;
+    right: 30px;
+
+    text-decoration: none;
+
+    color: #5a3e2b;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.sobre-link:hover {
+    color: #3e2a1d;
+
+    transform: scale(1.05);
+}
+
+
+
+/* ===== login ===== */
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: #f4e1c1; /* cor areia */
+}
+
+/* CAIXA LOGIN */
+.login-box {
+    width: 350px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+}
+
+/* TITULO */
+.login-box h1 {
+    color: #5a3e2b;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+/* SUBTITULO */
+.subtitulo {
+    color: #777;
+
+    margin-bottom: 30px;
+
+    font-size: 15px;
+}
+
+/* INPUTS */
+.login-box input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 18px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+
+    background: #f9f9f9;
+}
+
+/* EFEITO INPUT */
+.login-box input:focus {
+    border-color: #5a3e2b;
+
+    background: white;
+
+    box-shadow: 0 0 10px rgba(90, 62, 43, 0.2);
+}
+
+/* BOTÃO */
+.login-box button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #5a3e2b;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER BOTÃO */
+.login-box button:hover {
+    background: #3e2a1d;
+
+    transform: scale(1.02);
+}
+
+/* TEXTO CADASTRO */
+.cadastro {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    color: #666;
+}
+
+/* LINK CADASTRO */
+.cadastro a {
+    color: #5a3e2b;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+/* HOVER LINK */
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+/* ===== cadastro ===== */
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f4e1c1;
+
+    font-family: Arial, sans-serif;
+}
+
+/* CAIXA */
+.login-box {
+    width: 380px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+}
+
+/* TITULO */
+.login-box h1 {
+    color: #5a3e2b;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+/* SUBTITULO */
+.subtitulo {
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+/* INPUTS */
+.login-box input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 18px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: #f9f9f9;
+
+    transition: 0.3s;
+}
+
+/* FOCUS INPUT */
+.login-box input:focus {
+    border-color: #5a3e2b;
+
+    background: white;
+
+    box-shadow: 0 0 10px rgba(90, 62, 43, 0.2);
+}
+
+/* BOTÃO */
+.login-box button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #5a3e2b;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.login-box button:hover {
+    background: #3e2a1d;
+
+    transform: scale(1.02);
+}
+
+/* TEXTO */
+.cadastro {
+    margin-top: 20px;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+/* LINK */
+.cadastro a {
+    color: #5a3e2b;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+/* ===== esqueci senha ===== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f4e1c1;
+
+    font-family: Arial, sans-serif;
+}
+
+/* CAIXA */
+.login-box {
+    
+  width: 350px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+}
+
+/* TITULO */
+.login-box h1 {
+    color: #5a3e2b;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+/* SUBTITULO */
+.subtitulo {
+    color: #777;
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+}
+
+/* INPUT */
+.login-box input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: #f9f9f9;
+
+    transition: 0.3s;
+}
+
+/* FOCUS */
+.login-box input:focus {
+    border-color: #5a3e2b;
+
+    background: white;
+
+    box-shadow: 0 0 10px rgba(90, 62, 43, 0.2);
+}
+
+/* BOTÃO */
+.login-box button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #5a3e2b;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.login-box button:hover {
+    background: #3e2a1d;
+
+    transform: scale(1.02);
+}
+
+/* TEXTO */
+.cadastro {
+    margin-top: 20px;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+/* LINK */
+.cadastro a {
+    color: #5a3e2b;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== sobre o framey ===== */
+
+
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f4e1c1;
+
+    font-family: Arial, sans-serif;
+}
+
+.sobre-box {
+    width: 500px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+.sobre-box h1 {
+    color: #5a3e2b;
+
+    margin-bottom: 20px;
+}
+
+.sobre-box p {
+    margin-bottom: 15px;
+
+    color: #555;
+
+    line-height: 1.6;
+}
+
+.sobre-box a {
+    text-decoration: none;
+
+    color: white;
+
+    background: #5a3e2b;
+
+    padding: 12px 25px;
+
+    border-radius: 12px;
+
+    display: inline-block;
+
+    margin-top: 15px;
+}
+
+
+
+
+
+/* ===== foto ===== */
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+
+    font-family: Arial, sans-serif;
+
+      background: linear-gradient(
+        135deg,
+        #d6b38c
+    );
+    overflow-y: scroll;
+
+    overflow-x: hidden;
+
+    margin: 0;
+
+     min-height: 100vh;
+}
+/* TOPO */
+.topo {
+    width: 100%;
+
+    height: 80px;
+
+    background: #5a3e2b;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    z-index: 1000; }
+
+/* LOGO */
+.topo h1 {
+    position: absolute;
+
+    left: 40px;
+
+    color: white;
+
+    letter-spacing: 5px;
+}
+
+
+
+/* ICONS */
+.menu a {
+    color: white;
+
+    font-size: 24px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    transform: scale(1.15);
+
+    color: #f4e1c1;
+}
+
+/* AREA UPLOAD */
+.upload-area {
+
+    position: fixed;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 1000;
+
+}
+
+/* INPUT */
+#upload-foto {
+    display: none;
+}
+
+/* BOTÃO */
+
+   .upload-btn {
+    background: #5a3e2b;
+
+    color: white;
+
+    padding: 18px 35px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-size: 18px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.upload-btn:hover {
+    background: #3e2a1d;
+
+    transform: scale(1.05);
+}
+/* GALERIA */
+.galeria {
+
+    column-count: 3;
+
+    column-gap: 30px;
+
+    width: 100%;
+
+    padding-top: 140px;
+
+    padding-left: 40px;
+
+    padding-right: 40px;
+
+    padding-bottom: 140px;
+}
+
+/* CARD */
+.card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+
+    break-inside: avoid;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+/* FOTO */
+.card img {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+}
+/* INFO */
+.info {
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+/* TEXTO */
+.info p {
+    color: #333;
+
+    font-weight: bold;
+}
+
+/* AÇÕES */
+.acoes {
+    display: flex;
+
+    gap: 15px;
+}
+
+/* ICONES */
+.acoes i {
+    font-size: 20px;
+
+    color: #777;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.acoes i:hover {
+    color: #5a3e2b;
+
+    transform: scale(1.1);
+}
+
+/* MENU */
+.menu {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 220px;
+}

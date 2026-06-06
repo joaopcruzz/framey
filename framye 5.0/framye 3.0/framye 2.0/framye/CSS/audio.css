@@ -1,0 +1,420 @@
+/* ===== menu principal ===== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #d6b38c
+    );
+
+    min-height: 100vh;
+    
+}
+
+/* TOPO */
+.topo {
+
+    width: 100%;
+
+    height: 80px;
+
+    background: #5a3e2b;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+.topo h1 {
+    color: white;
+
+    letter-spacing: 5px;
+}
+
+/* MENU */
+.menu {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 220px;
+}
+
+/* LINKS */
+.menu a {
+    color: white;
+
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.menu a:hover {
+    transform: scale(1.15);
+
+    color: #f4e1c1;
+}
+
+/* CONTEUDO */
+.conteudo {
+    padding: 50px;
+}
+
+/* CARD */
+.card-principal {
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    width: 500px;
+
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.card-principal h2 {
+    color: #5a3e2b;
+
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+.card-principal p {
+    color: #555;
+
+    line-height: 1.5;
+}
+
+
+/* ===== historia ===== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* TOPO */
+.topo {
+
+    width: 100%;
+
+    height: 80px;
+
+    background: #5a3e2b;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+}
+
+/* LOGO */
+.topo h1 {
+
+    position: absolute;
+
+    left: 40px;
+
+    color: white;
+
+    letter-spacing: 5px;
+}
+
+
+/* ICONS */
+.menu a {
+
+    color: white;
+
+    font-size: 24px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+
+    transform: scale(1.15);
+
+    color: #f4e1c1;
+}
+
+/* BOTÃO */
+.escrever-area {
+
+    position: fixed;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+/* BTN */
+.escrever-btn {
+
+    background: #5a3e2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 18px 35px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    transition: 0.3s;
+}
+
+.escrever-btn:hover {
+
+    background: #3e2a1d;
+
+    transform: scale(1.05);
+}
+
+
+/* ===== gravador de voz ===== */
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* TOPO */
+.topo {
+
+    width: 100%;
+
+    height: 80px;
+
+    background: #5a3e2b;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+}
+
+
+
+
+
+/* BOTÃO */
+.gravar-area {
+
+    position: fixed;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+/* BTN */
+.gravar-btn {
+
+    background: #5a3e2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 18px 35px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.gravar-btn:hover {
+
+    background: #3e2a1d;
+}
+
+/* AUDIOS */
+.audios {
+
+    padding: 140px 40px;
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+/* CARD */
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* FOTO */
+.card img {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+}
+
+/* NOME */
+.card h3 {
+
+    color: #5a3e2b;
+
+    margin-bottom: 15px;
+}
+
+/* AUDIO */
+.card audio {
+
+    width: 100%;
+}
+
+/* MODAL */
+.modal {
+
+    width: 100%;
+
+    height: 100vh;
+
+    background: rgba(0,0,0,0.5);
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+/* CAIXA */
+.modal-box {
+
+    width: 500px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+/* INPUT */
+.modal-box input {
+
+    padding: 15px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+}
+
+/* BOTÕES */
+.modal-box button {
+
+    background: #5a3e2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+}

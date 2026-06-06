@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Framey</title>
+
+    <!-- Ícones -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../framye/CSS/his.css">
+    
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <header class="topo">
+
+        <h1>FRAMEY</h1>
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <a href="menu_principal.html">
+                <i class="fa-solid fa-house"></i>
+            </a>
+
+            <a href="audio.html">
+                <i class="fa-solid fa-microphone"></i>
+            </a>
+
+            <a href="fotos.html">
+                <i class="fa-solid fa-image"></i>
+            </a>
+
+            <a href="historias.html">
+                <i class="fa-solid fa-book-open"></i>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </nav>
+
+    </header>
+  <!-- BOTÃO -->
+    <div class="escrever-area">
+
+        <button onclick="abrirModal()"
+        class="escrever-btn">
+
+            <i class="fa-solid fa-pen"></i>
+
+            Escrever
+
+        </button>
+
+    </div>
+
+    <!-- CAIXAS -->
+    <main class="historias"
+    id="historias">
+
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal"
+    id="modal">
+
+        <div class="modal-box">
+
+            <h2>Nova História</h2>
+
+            <input type="text"
+            id="titulo"
+            placeholder="Título da história">
+
+            <textarea
+            id="texto"
+            placeholder="Escreva sua memória..."></textarea>
+
+            <button onclick="salvarHistoria()">
+                Salvar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const modal =
+        document.getElementById("modal");
+
+        const historias =
+        document.getElementById("historias");
+
+        // abrir modal
+        function abrirModal() {
+
+            modal.style.display = "flex";
+
+        }
+
+        // salvar história
+        function salvarHistoria() {
+
+            let titulo =
+            document.getElementById("titulo").value;
+
+            let texto =
+            document.getElementById("texto").value;
+
+            if(titulo === "" || texto === "") {
+
+                alert("Preencha tudo");
+
+                return;
+
+            }
+
+            // caixa
+            const card =
+            document.createElement("div");
+
+            card.classList.add("card");
+
+            card.innerHTML = `
+
+                <h3>${titulo}</h3>
+
+                <p>
+                    ${texto.substring(0, 80)}...
+                </p>
+
+            `;
+
+            // abrir história
+            card.onclick = function() {
+
+                alert(texto);
+
+            }
+
+            historias.appendChild(card);
+
+            // limpa
+            document.getElementById("titulo").value = "";
+
+            document.getElementById("texto").value = "";
+
+            modal.style.display = "none";
+
+        }
+
+    </script>
+    
+</body>
+</html>

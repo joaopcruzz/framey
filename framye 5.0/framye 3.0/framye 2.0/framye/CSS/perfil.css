@@ -1,0 +1,357 @@
+/* ===== menu principal ===== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #d6b38c
+    );
+
+    min-height: 100vh;
+    
+}
+
+/* TOPO */
+.topo {
+
+    width: 100%;
+
+    height: 80px;
+
+    background: #5a3e2b;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+.topo h1 {
+    color: white;
+
+    letter-spacing: 5px;
+}
+
+/* MENU */
+.menu {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 210px;
+}
+
+/* LINKS */
+.menu a {
+    color: white;
+
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.menu a:hover {
+    transform: scale(1.15);
+
+    color: #f4e1c1;
+}
+
+/* CONTEUDO */
+.conteudo {
+    padding: 50px;
+}
+
+/* CARD */
+.card-principal {
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    width: 500px;
+
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.card-principal h2 {
+    color: #5a3e2b;
+
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+.card-principal p {
+    color: #555;
+
+    line-height: 1.5;
+}
+
+/* ===== perfil ===== */
+
+/* RESET */
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+
+
+/* LOGO */
+.topo h1 {
+
+    position: absolute;
+
+    left: 40px;
+
+    color: white;
+
+    letter-spacing: 5px;
+}
+
+
+
+.menu a:hover {
+
+    transform: scale(1.15);
+
+    color: #f4e1c1;
+}
+
+/* CONTAINER */
+.perfil-container {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 130px 50px;
+
+    display: flex;
+
+    gap: 40px;
+}
+
+/* CARD PERFIL */
+.perfil-card {
+
+    width: 320px;
+
+    height: fit-content;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+
+    text-align: center;
+}
+
+/* FOTO */
+.foto {
+
+    width: 140px;
+
+    height: 140px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    margin-bottom: 20px;
+
+    border: 5px solid #f4e1c1;
+}
+
+/* NOME */
+.perfil-card h2 {
+
+    color: #5a3e2b;
+
+    margin-bottom: 10px;
+}
+
+/* CARGO */
+.cargo {
+
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+/* NÚMEROS */
+.numeros {
+
+    display: flex;
+
+    justify-content: space-around;
+
+    margin-bottom: 30px;
+}
+
+/* TITULOS */
+.numeros h3 {
+
+    color: #5a3e2b;
+}
+
+/* TEXTO */
+.numeros p {
+
+    color: #777;
+}
+
+/* BOTÃO */
+.editar {
+
+    width: 100%;
+
+    background: #5a3e2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.editar:hover {
+
+    background: #3e2a1d;
+}
+
+/* INFORMAÇÕES */
+.informacoes {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+/* BOX */
+.box {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.box h2 {
+
+    color: #5a3e2b;
+
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+.box p {
+
+    color: #555;
+
+    line-height: 1.7;
+}
+
+/* FAVORITAS */
+.favoritas {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* IMAGENS */
+.favoritas img {
+
+    width: 180px;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+/* TOPO TITULO */
+.titulo-box {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+/* ICONE */
+.editar-icone {
+
+    color: #5a3e2b;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.editar-icone:hover {
+
+    transform: scale(1.1);
+
+    color: #3e2a1d;
+}

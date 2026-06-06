@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Framey</title>
+
+    <!-- Ícones -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <header class="topo">
+
+        <h1>FRAMEY</h1>
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <a href="menu_principal.html">
+                <i class="fa-solid fa-house"></i>
+            </a>
+
+            <a href="audio.html">
+                <i class="fa-solid fa-microphone"></i>
+            </a>
+
+            <a href="fotos.html">
+                <i class="fa-solid fa-image"></i>
+            </a>
+
+            <a href="historias.html">
+                <i class="fa-solid fa-book-open"></i>
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </nav>
+
+    </header>
+  <!-- BOTÃO ADD FOTO -->
+    <div class="upload-area">
+
+        <label for="upload-foto" class="upload-btn">
+            + Adicionar Foto
+        </label>
+
+        <input type="file" id="upload-foto" accept="image/*">
+
+    </div>
+
+    <!-- GALERIA -->
+    <main class="galeria" id="galeria">
+
+    </main>
+
+    <script>
+
+        const uploadFoto =
+        document.getElementById("upload-foto");
+
+        const galeria =
+        document.getElementById("galeria");
+
+        uploadFoto.addEventListener("change", function(event) {
+
+            const arquivo =
+            event.target.files[0];
+
+            if(arquivo) {
+
+                const leitor =
+                new FileReader();
+
+                leitor.onload = function(e) {
+
+                    const card =
+                    document.createElement("div");
+
+                    card.classList.add("card");
+
+                    card.innerHTML = `
+
+                        <img src="${e.target.result}">
+
+                        <div class="info">
+
+                            <p>Minha memória</p>
+
+                            <div class="acoes">
+
+                                <i class="fa-regular fa-star"></i>
+
+                                <i class="fa-regular fa-bookmark"></i>
+
+                            </div>
+
+                        </div>
+
+                    `;
+
+                    galeria.appendChild(card);
+
+                }
+
+                leitor.readAsDataURL(arquivo);
+
+            }
+
+        });
+
+    </script>
+
+
+
+</body>
+</html>
